@@ -1,0 +1,6 @@
+mutation BookTrip($launchIds: ID!) {
+  bookTrips(launchIds: [$launchIds]) {
+    success
+    message
+  }
+}
